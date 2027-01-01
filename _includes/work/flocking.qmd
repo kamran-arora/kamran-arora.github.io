@@ -1,0 +1,10 @@
+<article class="work-item">
+  <p class="work-type">Preprint · 2026</p>
+  <h3 id="flocking-title">On reduced SPDE models for stochastic Cucker-Smale flocking dynamics</h3>
+  <p>We introduce, analyse and simulate a class of reduced SPDE models for stochastic Cucker-Smale dynamics.Our models are a computationally cheaper alternative that preserve the flocking behaviour of the underlying particle system.</p>
+  <p class="work-venue"><strong>Kamran Arora</strong>, Federico Cornalba, Ana Djurdjevac</p>
+  <ul class="work-links">
+    <li><a href="https://arxiv.org/abs/2610.41595" target="_blank" rel="noopener noreferrer">arXiv</a></li>
+    <li><a href="https://github.com/kamran-arora/reduced-SPDE-stochastic-cucker-smale" target="_blank" rel="noopener noreferrer">Code</a></li>
+  </ul>
+</article>
